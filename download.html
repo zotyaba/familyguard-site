@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Letöltés · FamilyGuard</title>
+<meta name="description" content="FamilyGuard: családi gépidő-felügyelet Windowsra. A valódi használatot méri, telefonról is irányítható, telefon és internet nélkül is működik. 30 napig ingyen, teljes funkcióval.">
+<meta property="og:title" content="FamilyGuard – Együtt vigyázunk az időre.">
+<meta property="og:description" content="FamilyGuard: családi gépidő-felügyelet Windowsra. A valódi használatot méri, telefonról is irányítható, telefon és internet nélkül is működik. 30 napig ingyen, teljes funkcióval.">
+<meta property="og:image" content="assets/img/phone-overview.webp">
+<meta name="theme-color" content="#0F4C4A">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="page-download">
+<a class="skip" href="#main">Ugrás a tartalomra</a>
+<header class="topbar" id="top">
+  <div class="wrap topbar-in">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.png" alt="" width="36" height="36">
+      <span>FamilyGuard</span>
+    </a>
+    <nav class="mainnav" id="mainnav">
+              <a href="index.html">Program funkciók</a>
+              <a href="manager.html">Manager kiegészítő</a>
+              <a href="download.html" aria-current="page">Letöltés</a>
+              <a href="pricing.html">Árak</a>
+            <a class="btn btn-accent btn-sm" href="download.html">Kipróbálom ingyen</a>
+    </nav>
+        <!-- language toggle: always at the right edge (texts of other lengths move, the switch does not);
+         a click on either half switches to the other language -->
+    <a class="lang" href="en-download.html" hreflang="en" title="English">
+      <span class="on">HU</span><span>EN</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="mainnav" aria-label="Menü">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero">
+  <div class="wrap">
+    <span class="eyebrow" style="color:var(--accent)">Windows 11 · Android</span>
+    <h1>Letöltés és telepítés</h1>
+    <p class="lead">Egyetlen telepítő, pár perc, és indulhat. Az első 30 nap ingyenes, minden funkcióval – internet nélkül is.</p>
+  </div>
+</section>
+
+<section class="sec-tight">
+  <div class="wrap">
+    <div class="dl">
+        <div class="dl-card main">
+    <div class="top">
+      <img src="assets/img/logo.png" alt="">      <div><h3>FamilyGuard</h3><div class="ver">A program a gyerekek gépeire</div></div>
+    </div>
+    <p>Szolgáltatás + zároló képernyő + admin felület + telefonos app kiszolgáló. A telepítő végigvezet: szülői jelszó, Tailscale, telefon párosítása.</p>
+          <p class="note warn">A telepítő letöltése a bemutató változatban még nem érhető el.</p>
+      </div>
+        <div class="dl-card">
+    <div class="top">
+      <span class="ic">🧭</span>      <div><h3>FamilyGuard Manager</h3><div class="ver">A család vezérlőpultja (nem kötelező)</div></div>
+    </div>
+    <p>A szülő gépére: minden családi gép, gyerek és frissítés egy ablakban. Nem kell telepíteni.</p>
+          <p class="note warn">A telepítő letöltése a bemutató változatban még nem érhető el.</p>
+      </div>
+    </div>
+
+    <div class="trial-banner" style="margin:28px 0 0">
+      <div class="big">30</div>
+      <div><p><b>30 napos próba, teljes funkcióval</b></p><p>A próbaidő az első indítással kezdődik. Nem kell regisztráció, internet sem. A próba végén a licenckulcsot az admin felületen vagy a telefonos appban adhatod meg. Ha nem veszed meg, a gép <b>soha nem marad zárolva</b>: a FamilyGuard egyszerűen abbahagyja a korlátozást.</p></div>
+    </div>
+
+    <details class="dl-mini" style="display:block">
+      <summary style="cursor:pointer;font-weight:700">Rendszergazdáknak: MSI csomag és csendes telepítés</summary>
+      <p class="muted" style="margin-top:10px">Több gépre, felhasználói kérdések nélkül. Csendes telepítésnél a beállító varázsló kimarad; a szülői jelszót az admin felület első indításakor kéri.</p>
+            <div class="stack">
+        <div class="cmd"><code>FamilyGuard-Setup.exe /quiet /norestart</code><button class="copy" data-copy="FamilyGuard-Setup.exe /quiet /norestart" data-copied="Kimásolva">Másolás</button></div>
+        <div class="cmd"><code>msiexec /i FamilyGuard.msi /qn</code><button class="copy" data-copy="msiexec /i FamilyGuard.msi /qn" data-copied="Kimásolva">Másolás</button></div>
+      </div>
+          </details>
+  </div>
+</section>
+
+<!-- PHONE APP -->
+<section class="sec sec-dark" id="phone">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Telefonos app</span>
+      <h2>A telefonos app a saját gépedről jön</h2>
+      <p class="lead">Nem kell Play Áruház és felhős fiók: az appot a családi gép szolgálja ki, a Tailscale biztonságos családi hálózatán át. Androidon Chrome-ból egy gombbal a kezdőképernyőre tehető.</p>
+    </div>
+        <div class="qr-row reveal">
+      <div class="qr-card">
+        <h3>1. Tailscale a telefonra</h3>
+        <div class="qr" data-qr="https://play.google.com/store/apps/details?id=com.tailscale.ipn" title="QR"></div>
+        <p>Ingyenes alkalmazás a Google Playből. Ugyanazzal a fiókkal jelentkezz be, mint a gépen.</p>
+        <a class="url" href="https://play.google.com/store/apps/details?id=com.tailscale.ipn" target="_blank" rel="noopener">play.google.com › Tailscale</a>
+      </div>
+      <div class="qr-card">
+        <h3>2. Ez az útmutató a telefonon</h3>
+        <div class="qr" data-qr="https://zotyaba.github.io/familyguard-site/download.html#phone" title="QR"></div>
+        <p>Olvasd be, és a telefonodon folytathatod (ugyanazon a Wi-Fin).</p>
+        <span class="url">https://zotyaba.github.io/familyguard-site/download.html#phone</span>
+      </div>
+      <div class="qr-card">
+        <h3>3. Párosítás a gépről</h3>
+        <div class="qr" style="display:grid;place-items:center;background:var(--bg-2);border-style:dashed">
+          <img src="assets/img/logo.png" alt="" style="width:72px;opacity:.85">
+        </div>
+        <p>A gépen: admin felület → Telefon → „Telefon összekapcsolási lépések”. Ott egy saját QR-kód és egy 6 karakteres párosító kód vár.</p>
+        <span class="url">A harmadik QR-kódot a te gépeden látod majd – az a saját, egyedi címedet tartalmazza.</span>
+      </div>
+    </div>
+      </div>
+</section>
+
+<!-- REQUIREMENTS -->
+<section class="sec" id="requirements">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Rendszerkövetelmények</span>
+      <h2>Mire van szükség?</h2>
+    </div>
+    <div class="req reveal">
+              <div class="card">
+          <h3><span class="ico" style="margin:0">🖥️</span>A gyerek gépe</h3>
+          <dl><dt>Rendszer</dt><dd>Windows 11, 64 bites (Windows 10 22H2: kísérleti)</dd><dt>Telepítés</dt><dd>Rendszergazdai jog kell (egyszer)</dd><dt>Hely</dt><dd>kb. 250 MB</dd><dt>.NET</dt><dd>Nem kell külön – a telepítő mindent tartalmaz</dd><dt>Fiókok</dt><dd>A gyereknek ajánlott normál (nem rendszergazda) fiók</dd></dl>
+        </div>
+              <div class="card">
+          <h3><span class="ico" style="margin:0">📱</span>A szülő telefonja</h3>
+          <dl><dt>Ajánlott</dt><dd>Android 9+ és Chrome</dd><dt>iPhone</dt><dd>Safari, kezdőképernyőre téve – kísérleti</dd><dt>Alkalmazás</dt><dd>Tailscale (ingyenes)</dd><dt>Értesítések</dt><dd>Web Push (Chrome), külön app nélkül</dd></dl>
+        </div>
+              <div class="card">
+          <h3><span class="ico" style="margin:0">🌐</span>Hálózat</h3>
+          <dl><dt>A gépek működéséhez</dt><dd>Nem kell internet</dd><dt>Telefonos irányításhoz</dt><dd>Internet + Tailscale a gépen és a telefonon</dd><dt>Tailscale</dt><dd>Ingyenes személyes csomag, a telepítő be is állítja</dd><dt>Nyitott port, router</dt><dd>Nem kell</dd></dl>
+        </div>
+              <div class="card">
+          <h3><span class="ico" style="margin:0">🧭</span>FamilyGuard Manager (nem kötelező)</h3>
+          <dl><dt>Rendszer</dt><dd>Windows 10 vagy 11, 64 bites</dd><dt>Futtatókörnyezet</dt><dd><a href="https://dotnet.microsoft.com/download/dotnet/8.0" target="_blank" rel="noopener">.NET 8 Desktop Runtime</a></dd><dt>Telefonos nézet</dt><dd>WebView2 (a Windows 11 része)</dd><dt>Hálózat</dt><dd>Tailscale, ugyanabban a hálózatban</dd></dl>
+        </div>
+          </div>
+  </div>
+</section>
+
+<!-- INSTALL GUIDE -->
+<section class="sec sec-alt" id="install">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Telepítési útmutató</span>
+      <h2>Lépésről lépésre</h2>
+      <p class="lead">Kb. 10 perc gépenként. Minden lépés kihagyható és később pótolható az admin felület „Telefon” oldalán.</p>
+    </div>
+    <ol class="guide" style="padding:0">
+              <li class="reveal"><div>
+          <h3>Töltsd le és indítsd el a telepítőt</h3>
+          <p style="margin:0">Futtasd a <code>FamilyGuard-Setup</code> fájlt a gyerek gépén, egy rendszergazdai fiókból.</p>
+          <ul><li>Ha a Windows SmartScreen figyelmeztet: „További információ” → „Futtatás mindenképp”. (A kódaláírás után ez eltűnik.)</li><li>A telepítő elindítja a FamilyGuard szolgáltatást, és Windows-indításkor automatikusan indul.</li></ul>
+        </div></li>
+              <li class="reveal"><div>
+          <h3>Szülői jelszó (háromszor)</h3>
+          <p style="margin:0">Kétszer beírod, majd egy új oldalon még egyszer – így biztosan nem gépeled el. Csak a lenyomata tárolódik.</p>
+          <ul><li>Legalább 6 karakter. Ezzel nyílik az admin felület, a napló, és ezzel zárható be a kapu.</li><li>Amíg nincs jelszó, a program semmit nem zárol.</li></ul>
+        </div></li>
+              <li class="reveal"><div>
+          <h3>Tailscale (a telefonos irányításhoz)</h3>
+          <p style="margin:0">A varázsló elmagyarázza, telepíti (ha még nincs), és bejelentkezteti egy linkkel vagy QR-kóddal.</p>
+          <ul><li>Ingyenes személyes fiók elég (Google-, Microsoft- vagy Apple-fiókkal).</li><li>Kihagyható: a FamilyGuard nélküle is működik, csak telefonról nem éred el.</li></ul>
+        </div></li>
+              <li class="reveal"><div>
+          <h3>Gyerek felvétele</h3>
+          <p style="margin:0">Admin felület → „Felhasználók” → „Fiók hozzáadása erről a gépről”: kiválasztod a gyerek Windows-fiókját, nevet adsz neki.</p>
+          <ul><li>A Windows profilképét is átveszi, ha van.</li><li>Csak azok a fiókok kerülnek felügyelet alá, amelyeket felveszel. A szülői fiókok soha.</li></ul>
+        </div></li>
+              <li class="reveal"><div>
+          <h3>Szabályok</h3>
+          <p style="margin:0">„Gyerekek és idő”: reggeli kapu, esti zárás, napi időkeret napokra bontva, programkorlátok, figyelmeztetések.</p>
+          <ul><li>A „Feloldókód” oldalon választod ki vagy írod meg a kód szabályát – élő ellenőrzéssel és példákkal.</li></ul>
+        </div></li>
+              <li class="reveal"><div>
+          <h3>Telefon párosítása</h3>
+          <p style="margin:0">Admin felület → „Telefon” → „Telefon összekapcsolási lépések”: QR-kód a telefonra, és egy egyszer használatos 6 karakteres párosító kód.</p>
+          <ul><li>Androidon Chrome-ban: „Telepítés a telefonra” – onnantól app ikonként indul.</li><li>Második szülő telefonja: meghívó link a telefonos app menüjében („Beállítás másik telefonra”).</li></ul>
+        </div></li>
+              <li class="reveal"><div>
+          <h3>További gépek</h3>
+          <p style="margin:0">Ugyanez a telepítő, a varázslóban: „Már használom a telefonos appot – gép hozzáadása”. QR-kóddal egy perc.</p>
+          <ul><li>Ugyanaz a gyerek több gépen: „Más gépen is…” – a napi idő összeadódik.</li><li>A frissítések ezután maguktól mennek minden gépre.</li></ul>
+        </div></li>
+          </ol>
+    <div class="note" style="margin-top:28px;max-width:980px">
+      <b>Eltávolítás – bármikor.</b> Windows Beállítások → Alkalmazások → FamilyGuard → Eltávolítás (rendszergazdai jelszóval). A szülői jelszó mindig törlődik; a beállítások és a napló megmarad, hacsak nem kéred az „adatok törlését is”. A Windows rendszergazdája mindig leállíthatja vagy eltávolíthatja a programot – soha nem zár ki.    </div>
+  </div>
+</section>
+<script src="assets/js/qrcode.min.js"></script>
+</main>
+<footer class="footer">
+  <div class="wrap footer-in">
+    <div class="footer-brand">
+      <a class="brand" href="index.html"><img src="assets/img/logo.png" alt="" width="32" height="32"><span>FamilyGuard</span></a>
+      <p>Együtt vigyázunk az időre.</p>
+      <p class="muted small">Magyar fejlesztés, egy család igényeiből születve.</p>
+    </div>
+    <div>
+      <h4>Termék</h4>
+      <a href="index.html#features">Program funkciók</a>
+      <a href="manager.html">Manager kiegészítő</a>
+      <a href="download.html#phone">Telefonos app</a>
+      <a href="pricing.html">Árak</a>
+    </div>
+    <div>
+      <h4>Segítség</h4>
+      <a href="download.html#install">Telepítési útmutató</a>
+      <a href="download.html#requirements">Rendszerkövetelmények</a>
+      <a href="pricing.html#faq">Gyakori kérdések</a>
+      <a href="soon.html">Licenc ellenőrzése</a>
+    </div>
+    <div>
+      <h4>Kapcsolat</h4>
+      <a href="mailto:hello@familyguard.example">hello@familyguard.example</a>
+      <span class="lang footer-lang">
+        <a href="download.html" class="on">Magyar</a>
+        <a href="en-download.html">English</a>
+      </span>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 FamilyGuard</span>
+    <span class="demo-note">Bemutató oldal – a vásárlás és a licenckulcsok csak demók.</span>
+  </div>
+</footer>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
